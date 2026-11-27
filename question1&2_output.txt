@@ -1,0 +1,89 @@
+
+Question 1 output
+
+
+switched to db library
+
+{
+  acknowledged: true,
+  insertedIds: {
+    '0': ObjectId('6927a1b2c3d4e5f601234567'),
+    '1': ObjectId('6927a1b2c3d4e5f601234568'),
+    '2': ObjectId('6927a1b2c3d4e5f601234569'),
+    '3': ObjectId('6927a1b2c3d4e5f60123456a')
+  }
+}
+
+admin    40.00 KiB
+config   72.00 KiB
+library  40.00 KiB
+local    72.00 KiB
+
+members
+
+{ name: 'Ravi', address: { city: 'Chennai', pin: '600001' } }
+{ name: 'Kumar', address: { city: 'Chennai', pin: '600028' } }
+
+{ name: 'Ravi', borrowed: [ 'Python Basics', 'MongoDB Guide' ] }
+{ name: 'Sita', borrowed: [ 'MongoDB Guide' ] }
+
+{ name: 'Ravi' }
+
+{ name: 'Kumar' }
+
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+2
+
+true
+
+Question 2 output
+Question 2
+
+output 1 
+{
+ acknowledged: true,
+ insertedIds: {
+ '0': ObjectId('6747a1c2e4b0f1a2b3c4d5e1'),
+ '1': ObjectId('6747a1c2e4b0f1a2b3c4d5e2'),
+ '2': ObjectId('6747a1c2e4b0f1a2b3c4d5e3'),
+ '3': ObjectId('6747a1c2e4b0f1a2b3c4d5e4'),
+ '4': ObjectId('6747a1c2e4b0f1a2b3c4d5e5'),
+ '5': ObjectId('6747a1c2e4b0f1a2b3c4d5e6')
+ }
+}
+
+Output 2
+{ orderId: 1, product: 'Laptop' }
+{ orderId: 2, product: 'Mouse' }
+{ orderId: 5, product: 'Headphones' }
+
+Output 3
+{ orderId: 1, customer: 'Arun', lineTotal: 55000 }
+{ orderId: 2, customer: 'Divya', lineTotal: 1000 }
+{ orderId: 3, customer: 'Arun', lineTotal: 400 }
+{ orderId: 4, customer: 'Meena', lineTotal: 200 }
+{ orderId: 5, customer: 'Divya', lineTotal: 1500 }
+{ orderId: 6, customer: 'Karthik', lineTotal: 7000 }
+
+Output 4
+{ _id: 'Electronics', totalQty: 4 }
+{ _id: 'Stationery', totalQty: 30 }
+{ _id: 'Furniture', totalQty: 2 }
+
+
+Output 5
+{ _id: 'Electronics', revenue: 57500, avgPrice: 19000 }
+{ _id: 'Furniture', revenue: 7000, avgPrice: 3500 }
+{ _id: 'Stationery', revenue: 600, avgPrice: 25 }
+
+
+Output 6
+{ _id: 'Arun', spent: 55400 }
+{ _id: 'Karthik', spent: 7000 }
